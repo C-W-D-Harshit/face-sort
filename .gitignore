@@ -34,3 +34,6 @@ pnpm-debug.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# ONNX models (download with scripts/download-models.sh)
+public/models/*.onnx
